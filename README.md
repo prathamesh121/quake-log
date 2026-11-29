@@ -11,19 +11,19 @@ node scripts/update.mjs
 ```
 
 <!-- latest -->
-## Last 24 hours (2026-11-28): 40 quakes
+## Last 24 hours (2026-11-29): 53 quakes
 
 | # | Mag | Location | Time (UTC) | Depth |
 |---|---|---|---|---|
-| 1 | 6.7 | [62 km NNW of Yelizovo, Russia](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue3p) | 2026-11-28 13:15 | 188 km | ⚠️
-| 2 | 5.2 | [93 km W of San Antonio de los Cobres, Argentina](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue1h) | 2026-11-28 02:25 | 175 km |
-| 3 | 5.1 | [73 km NNW of Phôngsali, Laos](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue1b) | 2026-11-28 01:17 | 10 km |
-| 4 | 4.8 | [167 km N of Hicks Bay, New Zealand](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue1a) | 2026-11-28 01:08 | 10 km |
-| 5 | 4.7 | [46 km S of Tobelo, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue3f) | 2026-11-28 11:07 | 161 km |
-| 6 | 4.7 | [130 km NE of Bitung, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue1d) | 2026-11-28 01:36 | 55 km |
-| 7 | 4.6 | [132 km E of Neiafu, Tonga](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue32) | 2026-11-28 09:16 | 10 km |
-| 8 | 4.6 | [26 km NNW of Cuya, Chile](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue1k) | 2026-11-28 02:55 | 79 km |
-| 9 | 4.5 | [154 km WSW of Banda Aceh, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue2z) | 2026-11-28 08:30 | 34 km |
-| 10 | 4.5 | [Izu Islands, Japan region](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue0a) | 2026-11-27 21:47 | 10 km |
+| 1 | 5.4 | [170 km NW of Tobelo, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue8i) | 2026-11-29 01:30 | 35 km |
+| 2 | 5.3 | [central Mid-Atlantic Ridge](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uea9) | 2026-11-29 07:34 | 10 km |
+| 3 | 5.2 | [173 km NW of Sola, Vanuatu](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uecw) | 2026-11-29 20:29 | 10 km |
+| 4 | 5.1 | [78 km SSW of Lakatoro, Vanuatu](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue96) | 2026-11-29 04:14 | 10 km |
+| 5 | 5.1 | [182 km N of Hicks Bay, New Zealand](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue8s) | 2026-11-29 02:27 | 10 km |
+| 6 | 5.0 | [36 km WNW of Naha, Japan](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue97) | 2026-11-29 04:17 | 38 km |
+| 7 | 4.9 | [182 km NW of Tobelo, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue9f) | 2026-11-29 04:54 | 35 km |
+| 8 | 4.8 | [204 km E of Sola, Vanuatu](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue7w) | 2026-11-28 23:31 | 10 km |
+| 9 | 4.6 | [5 km SSW of Bayano, Panama](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueci) | 2026-11-29 19:32 | 10 km |
+| 10 | 4.6 | [59 km NE of Lae, Papua New Guinea](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueaf) | 2026-11-29 08:38 | 75 km |
 
-[Full report](data/2026/11/2026-11-28.md)
+[Full report](data/2026/11/2026-11-29.md)
