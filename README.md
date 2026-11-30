@@ -11,7 +11,7 @@ node scripts/update.mjs
 ```
 
 <!-- latest -->
-## Last 24 hours (2026-11-29): 53 quakes
+## Last 24 hours (2026-11-30): 44 quakes
 
 | # | Mag | Location | Time (UTC) | Depth |
 |---|---|---|---|---|
@@ -21,9 +21,9 @@ node scripts/update.mjs
 | 4 | 5.1 | [78 km SSW of Lakatoro, Vanuatu](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue96) | 2026-11-29 04:14 | 10 km |
 | 5 | 5.1 | [182 km N of Hicks Bay, New Zealand](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue8s) | 2026-11-29 02:27 | 10 km |
 | 6 | 5.0 | [36 km WNW of Naha, Japan](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue97) | 2026-11-29 04:17 | 38 km |
-| 7 | 4.9 | [182 km NW of Tobelo, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue9f) | 2026-11-29 04:54 | 35 km |
-| 8 | 4.8 | [204 km E of Sola, Vanuatu](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue7w) | 2026-11-28 23:31 | 10 km |
+| 7 | 4.9 | [105 km ENE of Georgetown, Saint Helena](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ued7) | 2026-11-29 21:48 | 10 km |
+| 8 | 4.9 | [182 km NW of Tobelo, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue9f) | 2026-11-29 04:54 | 35 km |
 | 9 | 4.6 | [5 km SSW of Bayano, Panama](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueci) | 2026-11-29 19:32 | 10 km |
 | 10 | 4.6 | [59 km NE of Lae, Papua New Guinea](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueaf) | 2026-11-29 08:38 | 75 km |
 
-[Full report](data/2026/11/2026-11-29.md)
+[Full report](data/2026/11/2026-11-30.md)
