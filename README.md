@@ -11,19 +11,19 @@ node scripts/update.mjs
 ```
 
 <!-- latest -->
-## Last 24 hours (2026-11-30): 44 quakes
+## Last 24 hours (2026-11-30): 116 quakes
 
 | # | Mag | Location | Time (UTC) | Depth |
 |---|---|---|---|---|
-| 1 | 5.4 | [170 km NW of Tobelo, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue8i) | 2026-11-29 01:30 | 35 km |
-| 2 | 5.3 | [central Mid-Atlantic Ridge](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uea9) | 2026-11-29 07:34 | 10 km |
-| 3 | 5.2 | [173 km NW of Sola, Vanuatu](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uecw) | 2026-11-29 20:29 | 10 km |
-| 4 | 5.1 | [78 km SSW of Lakatoro, Vanuatu](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue96) | 2026-11-29 04:14 | 10 km |
-| 5 | 5.1 | [182 km N of Hicks Bay, New Zealand](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue8s) | 2026-11-29 02:27 | 10 km |
-| 6 | 5.0 | [36 km WNW of Naha, Japan](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue97) | 2026-11-29 04:17 | 38 km |
-| 7 | 4.9 | [105 km ENE of Georgetown, Saint Helena](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ued7) | 2026-11-29 21:48 | 10 km |
-| 8 | 4.9 | [182 km NW of Tobelo, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue9f) | 2026-11-29 04:54 | 35 km |
-| 9 | 4.6 | [5 km SSW of Bayano, Panama](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueci) | 2026-11-29 19:32 | 10 km |
-| 10 | 4.6 | [59 km NE of Lae, Papua New Guinea](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueaf) | 2026-11-29 08:38 | 75 km |
+| 1 | 7.4 | [295 km ESE of Attu Station, Alaska](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5) | 2026-11-30 03:07 | 10 km | ⚠️
+| 2 | 6.8 | [4 km ESE of Nueva Palestina, Mexico](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uei4) | 2026-11-30 13:36 | 139 km | ⚠️
+| 3 | 6.0 | [287 km ESE of Attu Station, Alaska](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee7) | 2026-11-30 03:12 | 10 km |
+| 4 | 5.6 | [287 km ESE of Attu Station, Alaska](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueee) | 2026-11-30 03:35 | 10 km |
+| 5 | 5.4 | [287 km ESE of Attu Station, Alaska](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueg6) | 2026-11-30 06:52 | 10 km | ⚠️
+| 6 | 5.4 | [284 km ESE of Attu Station, Alaska](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueea) | 2026-11-30 03:18 | 19 km |
+| 7 | 5.3 | [northern Mid-Atlantic Ridge](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uehk) | 2026-11-30 10:33 | 10 km |
+| 8 | 5.3 | [281 km ESE of Attu Station, Alaska](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uefc) | 2026-11-30 05:21 | 10 km | ⚠️
+| 9 | 5.2 | [269 km ESE of Attu Station, Alaska](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueli) | 2026-11-30 20:24 | 10 km |
+| 10 | 5.2 | [261 km ESE of Attu Station, Alaska](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uehy) | 2026-11-30 12:53 | 10 km |
 
 [Full report](data/2026/11/2026-11-30.md)
