@@ -20,10 +20,10 @@ node scripts/update.mjs
 | 3 | 5.2 | [33 km WSW of Nanwalek, Alaska](https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xuzgkh) | 2026-12-02 02:57 | 70 km | ⚠️
 | 4 | 5.1 | [225 km E of Kuril’sk, Russia](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf0v) | 2026-12-02 10:01 | 35 km |
 | 5 | 5.1 | [264 km WSW of Adak, Alaska](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf01) | 2026-12-02 06:28 | 10 km |
-| 6 | 4.8 | [9 km NW of Point MacKenzie, Alaska](https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xvdqji) | 2026-12-02 05:09 | 38 km | ⚠️
-| 7 | 4.8 | [156 km S of Severo-Kuril’sk, Russia](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uez8) | 2026-12-02 04:10 | 40 km |
-| 8 | 4.8 | [Rat Islands, Aleutian Islands, Alaska](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueu4) | 2026-12-01 15:59 | 9 km |
-| 9 | 4.8 | [179 km WSW of Gorontalo, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uetj) | 2026-12-01 12:11 | 186 km |
+| 6 | 5.0 | [21 km W of Pariaman, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf1n) | 2026-12-02 13:17 | 111 km |
+| 7 | 4.8 | [9 km NW of Point MacKenzie, Alaska](https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xvdqji) | 2026-12-02 05:09 | 38 km | ⚠️
+| 8 | 4.8 | [156 km S of Severo-Kuril’sk, Russia](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uez8) | 2026-12-02 04:10 | 40 km |
+| 9 | 4.8 | [Rat Islands, Aleutian Islands, Alaska](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueu4) | 2026-12-01 15:59 | 9 km |
 | 10 | 4.7 | [22 km S of Hihifo, Tonga](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uey8) | 2026-12-02 01:06 | 108 km |
 
 [Full report](data/2026/12/2026-12-02.md)
