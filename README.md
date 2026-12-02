@@ -11,19 +11,19 @@ node scripts/update.mjs
 ```
 
 <!-- latest -->
-## Last 24 hours (2026-12-02): 52 quakes
+## Last 24 hours (2026-12-02): 49 quakes
 
 | # | Mag | Location | Time (UTC) | Depth |
 |---|---|---|---|---|
-| 1 | 5.2 | [33 km WSW of Nanwalek, Alaska](https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xuzgkh) | 2026-12-02 02:57 | 70 km | ⚠️
-| 2 | 5.0 | [south of the Fiji Islands](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uesn) | 2026-12-01 09:26 | 576 km |
-| 3 | 4.9 | [45 km ESE of Īlām, Iran](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uesx) | 2026-12-01 09:56 | 10 km |
-| 4 | 4.8 | [9 km NW of Point MacKenzie, Alaska](https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xvdqji) | 2026-12-02 05:09 | 38 km | ⚠️
-| 5 | 4.8 | [156 km S of Severo-Kuril’sk, Russia](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uez8) | 2026-12-02 04:10 | 40 km |
-| 6 | 4.8 | [Rat Islands, Aleutian Islands, Alaska](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueu4) | 2026-12-01 15:59 | 9 km |
-| 7 | 4.8 | [179 km WSW of Gorontalo, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uetj) | 2026-12-01 12:11 | 186 km |
-| 8 | 4.8 | [21 km NNW of Maliana, Timor Leste](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ues2) | 2026-12-01 07:20 | 10 km |
-| 9 | 4.7 | [22 km S of Hihifo, Tonga](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uey8) | 2026-12-02 01:06 | 108 km |
-| 10 | 4.7 | [20 km WNW of Tyrma, Russia](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uey4) | 2026-12-02 00:24 | 12 km |
+| 1 | 5.3 | [71 km N of Isangel, Vanuatu](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uezw) | 2026-12-02 06:02 | 243 km |
+| 2 | 5.2 | [40 km SSE of Severo-Kuril’sk, Russia](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf17) | 2026-12-02 11:07 | 72 km |
+| 3 | 5.2 | [33 km WSW of Nanwalek, Alaska](https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xuzgkh) | 2026-12-02 02:57 | 70 km | ⚠️
+| 4 | 5.1 | [225 km E of Kuril’sk, Russia](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf0v) | 2026-12-02 10:01 | 35 km |
+| 5 | 5.1 | [264 km WSW of Adak, Alaska](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf01) | 2026-12-02 06:28 | 10 km |
+| 6 | 4.8 | [9 km NW of Point MacKenzie, Alaska](https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xvdqji) | 2026-12-02 05:09 | 38 km | ⚠️
+| 7 | 4.8 | [156 km S of Severo-Kuril’sk, Russia](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uez8) | 2026-12-02 04:10 | 40 km |
+| 8 | 4.8 | [Rat Islands, Aleutian Islands, Alaska](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueu4) | 2026-12-01 15:59 | 9 km |
+| 9 | 4.8 | [179 km WSW of Gorontalo, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uetj) | 2026-12-01 12:11 | 186 km |
+| 10 | 4.7 | [22 km S of Hihifo, Tonga](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uey8) | 2026-12-02 01:06 | 108 km |
 
 [Full report](data/2026/12/2026-12-02.md)
