@@ -11,19 +11,19 @@ node scripts/update.mjs
 ```
 
 <!-- latest -->
-## Last 24 hours (2026-11-30): 116 quakes
+## Last 24 hours (2026-12-02): 52 quakes
 
 | # | Mag | Location | Time (UTC) | Depth |
 |---|---|---|---|---|
-| 1 | 7.4 | [295 km ESE of Attu Station, Alaska](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5) | 2026-11-30 03:07 | 10 km | ⚠️
-| 2 | 6.8 | [4 km ESE of Nueva Palestina, Mexico](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uei4) | 2026-11-30 13:36 | 139 km | ⚠️
-| 3 | 6.0 | [287 km ESE of Attu Station, Alaska](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee7) | 2026-11-30 03:12 | 10 km |
-| 4 | 5.6 | [287 km ESE of Attu Station, Alaska](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueee) | 2026-11-30 03:35 | 10 km |
-| 5 | 5.4 | [287 km ESE of Attu Station, Alaska](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueg6) | 2026-11-30 06:52 | 10 km | ⚠️
-| 6 | 5.4 | [284 km ESE of Attu Station, Alaska](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueea) | 2026-11-30 03:18 | 19 km |
-| 7 | 5.3 | [northern Mid-Atlantic Ridge](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uehk) | 2026-11-30 10:33 | 10 km |
-| 8 | 5.3 | [281 km ESE of Attu Station, Alaska](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uefc) | 2026-11-30 05:21 | 10 km | ⚠️
-| 9 | 5.2 | [269 km ESE of Attu Station, Alaska](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueli) | 2026-11-30 20:24 | 10 km |
-| 10 | 5.2 | [261 km ESE of Attu Station, Alaska](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uehy) | 2026-11-30 12:53 | 10 km |
+| 1 | 5.2 | [33 km WSW of Nanwalek, Alaska](https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xuzgkh) | 2026-12-02 02:57 | 70 km | ⚠️
+| 2 | 5.0 | [south of the Fiji Islands](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uesn) | 2026-12-01 09:26 | 576 km |
+| 3 | 4.9 | [45 km ESE of Īlām, Iran](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uesx) | 2026-12-01 09:56 | 10 km |
+| 4 | 4.8 | [9 km NW of Point MacKenzie, Alaska](https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xvdqji) | 2026-12-02 05:09 | 38 km | ⚠️
+| 5 | 4.8 | [156 km S of Severo-Kuril’sk, Russia](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uez8) | 2026-12-02 04:10 | 40 km |
+| 6 | 4.8 | [Rat Islands, Aleutian Islands, Alaska](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueu4) | 2026-12-01 15:59 | 9 km |
+| 7 | 4.8 | [179 km WSW of Gorontalo, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uetj) | 2026-12-01 12:11 | 186 km |
+| 8 | 4.8 | [21 km NNW of Maliana, Timor Leste](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ues2) | 2026-12-01 07:20 | 10 km |
+| 9 | 4.7 | [22 km S of Hihifo, Tonga](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uey8) | 2026-12-02 01:06 | 108 km |
+| 10 | 4.7 | [20 km WNW of Tyrma, Russia](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uey4) | 2026-12-02 00:24 | 12 km |
 
-[Full report](data/2026/11/2026-11-30.md)
+[Full report](data/2026/12/2026-12-02.md)
