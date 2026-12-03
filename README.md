@@ -11,19 +11,19 @@ node scripts/update.mjs
 ```
 
 <!-- latest -->
-## Last 24 hours (2026-12-02): 49 quakes
+## Last 24 hours (2026-12-03): 52 quakes
 
 | # | Mag | Location | Time (UTC) | Depth |
 |---|---|---|---|---|
-| 1 | 5.3 | [71 km N of Isangel, Vanuatu](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uezw) | 2026-12-02 06:02 | 243 km |
-| 2 | 5.2 | [40 km SSE of Severo-Kuril’sk, Russia](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf17) | 2026-12-02 11:07 | 72 km |
-| 3 | 5.2 | [33 km WSW of Nanwalek, Alaska](https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xuzgkh) | 2026-12-02 02:57 | 70 km | ⚠️
-| 4 | 5.1 | [225 km E of Kuril’sk, Russia](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf0v) | 2026-12-02 10:01 | 35 km |
-| 5 | 5.1 | [264 km WSW of Adak, Alaska](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf01) | 2026-12-02 06:28 | 10 km |
-| 6 | 5.0 | [21 km W of Pariaman, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf1n) | 2026-12-02 13:17 | 111 km |
-| 7 | 4.8 | [9 km NW of Point MacKenzie, Alaska](https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xvdqji) | 2026-12-02 05:09 | 38 km | ⚠️
-| 8 | 4.8 | [156 km S of Severo-Kuril’sk, Russia](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uez8) | 2026-12-02 04:10 | 40 km |
-| 9 | 4.8 | [Rat Islands, Aleutian Islands, Alaska](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueu4) | 2026-12-01 15:59 | 9 km |
-| 10 | 4.7 | [22 km S of Hihifo, Tonga](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uey8) | 2026-12-02 01:06 | 108 km |
+| 1 | 5.7 | [262 km WSW of Adak, Alaska](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufaf) | 2026-12-03 10:59 | 18 km | ⚠️
+| 2 | 5.6 | [southeast of Easter Island](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf91) | 2026-12-03 02:57 | 10 km |
+| 3 | 5.4 | [21 km ESE of Tosya, Turkey](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufap) | 2026-12-03 12:01 | 10 km |
+| 4 | 5.4 | [192 km NW of Tobelo, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf62) | 2026-12-02 20:07 | 10 km |
+| 5 | 5.3 | [64 km NNW of Ende, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufaj) | 2026-12-03 11:32 | 10 km |
+| 6 | 5.2 | [171 km NW of Tobelo, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf3p) | 2026-12-02 15:59 | 35 km |
+| 7 | 5.1 | [166 km SSW of ‘Ohonua, Tonga](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf5f) | 2026-12-02 19:05 | 35 km |
+| 8 | 5.1 | [southern Mid-Atlantic Ridge](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf4y) | 2026-12-02 18:20 | 10 km |
+| 9 | 5.1 | [West Chile Rise](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf4e) | 2026-12-02 16:51 | 10 km |
+| 10 | 5.0 | [30 km S of Mulatupo, Panama](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf4v) | 2026-12-02 17:45 | 10 km |
 
-[Full report](data/2026/12/2026-12-02.md)
+[Full report](data/2026/12/2026-12-03.md)
