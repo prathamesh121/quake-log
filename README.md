@@ -11,19 +11,19 @@ node scripts/update.mjs
 ```
 
 <!-- latest -->
-## Last 24 hours (2026-12-03): 66 quakes
+## Last 24 hours (2026-12-04): 73 quakes
 
 | # | Mag | Location | Time (UTC) | Depth |
 |---|---|---|---|---|
-| 1 | 5.7 | [262 km WSW of Adak, Alaska](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufaf) | 2026-12-03 10:59 | 18 km | ⚠️
-| 2 | 5.6 | [southeast of Easter Island](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf91) | 2026-12-03 02:57 | 10 km |
-| 3 | 5.4 | [21 km ESE of Tosya, Turkey](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufap) | 2026-12-03 12:01 | 10 km |
-| 4 | 5.4 | [192 km NW of Tobelo, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf62) | 2026-12-02 20:07 | 10 km |
-| 5 | 5.3 | [64 km NNW of Ende, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufaj) | 2026-12-03 11:32 | 10 km |
-| 6 | 5.0 | [7 km WNW of Tonosí, Panama](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufdw) | 2026-12-03 17:42 | 10 km |
-| 7 | 4.9 | [Tonga region](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufbh) | 2026-12-03 16:03 | 10 km |
-| 8 | 4.9 | [Mariana Islands region](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufa2) | 2026-12-03 08:54 | 63 km |
-| 9 | 4.9 | [48 km NNE of Eimeo, Australia](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf8t) | 2026-12-03 02:21 | 10 km |
-| 10 | 4.9 | [237 km WSW of Adak, Alaska](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf6s) | 2026-12-02 21:47 | 9 km |
+| 1 | 5.4 | [121 km S of Unalaska, Alaska](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufjc) | 2026-12-04 03:23 | 17 km |
+| 2 | 5.3 | [113 km WNW of Lata, Solomon Islands](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uflx) | 2026-12-04 12:47 | 10 km |
+| 3 | 5.1 | [west of Macquarie Island](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufli) | 2026-12-04 11:07 | 10 km |
+| 4 | 5.0 | [Prince Edward Islands region](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufpy) | 2026-12-04 18:30 | 10 km |
+| 5 | 4.9 | [South Sandwich Islands region](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufl5) | 2026-12-04 09:18 | 10 km |
+| 6 | 4.9 | [275 km ESE of Attu Station, Alaska](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufg9) | 2026-12-03 21:37 | 10 km |
+| 7 | 4.8 | [120 km ENE of Hihifo, Tonga](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufj9) | 2026-12-04 02:44 | 10 km |
+| 8 | 4.4 | [132 km SE of Kuril’sk, Russia](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufpv) | 2026-12-04 18:07 | 35 km |
+| 9 | 4.4 | [7 km ESE of Mazo Cruz, Peru](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufka) | 2026-12-04 06:34 | 210 km |
+| 10 | 4.4 | [4 km ENE of Villa Comaltitlán, Mexico](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufin) | 2026-12-04 01:35 | 115 km |
 
-[Full report](data/2026/12/2026-12-03.md)
+[Full report](data/2026/12/2026-12-04.md)
