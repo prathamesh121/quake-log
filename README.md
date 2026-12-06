@@ -11,19 +11,19 @@ node scripts/update.mjs
 ```
 
 <!-- latest -->
-## Last 24 hours (2026-12-05): 86 quakes
+## Last 24 hours (2026-12-06): 44 quakes
 
 | # | Mag | Location | Time (UTC) | Depth |
 |---|---|---|---|---|
-| 1 | 6.4 | [Fiji region](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsm) | 2026-12-04 22:15 | 575 km |
-| 2 | 5.4 | [121 km S of Unalaska, Alaska](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufjc) | 2026-12-04 03:23 | 17 km |
-| 3 | 5.3 | [113 km WNW of Lata, Solomon Islands](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uflx) | 2026-12-04 12:47 | 10 km |
-| 4 | 5.1 | [west of Macquarie Island](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufli) | 2026-12-04 11:07 | 10 km |
-| 5 | 5.0 | [Prince Edward Islands region](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufpy) | 2026-12-04 18:30 | 10 km |
-| 6 | 4.9 | [South Sandwich Islands region](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufl5) | 2026-12-04 09:18 | 10 km |
-| 7 | 4.8 | [120 km ENE of Hihifo, Tonga](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufj9) | 2026-12-04 02:44 | 10 km |
-| 8 | 4.4 | [132 km SE of Kuril’sk, Russia](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufpv) | 2026-12-04 18:07 | 35 km |
-| 9 | 4.4 | [7 km ESE of Mazo Cruz, Peru](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufka) | 2026-12-04 06:34 | 210 km |
-| 10 | 4.4 | [4 km ENE of Villa Comaltitlán, Mexico](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufin) | 2026-12-04 01:35 | 115 km |
+| 1 | 5.6 | [D'Entrecasteaux Islands region](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug3j) | 2026-12-06 12:21 | 10 km |
+| 2 | 5.6 | [108 km NNE of Bangkalan, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug1q) | 2026-12-06 06:03 | 589 km |
+| 3 | 5.2 | [249 km ESE of Tadine, New Caledonia](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug3n) | 2026-12-06 12:47 | 10 km |
+| 4 | 4.9 | [D'Entrecasteaux Islands region](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug3i) | 2026-12-06 12:17 | 10 km |
+| 5 | 4.8 | [D'Entrecasteaux Islands region](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug3f) | 2026-12-06 11:40 | 10 km |
+| 6 | 4.8 | [Fiji region](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug3a) | 2026-12-06 10:00 | 588 km |
+| 7 | 4.8 | [south of the Kermadec Islands](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufz5) | 2026-12-05 19:22 | 10 km |
+| 8 | 4.7 | [Antarctic Peninsula](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug4m) | 2026-12-06 16:17 | 10 km |
+| 9 | 4.7 | [88 km NW of Campo Verde, Peru](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug04) | 2026-12-05 21:55 | 10 km |
+| 10 | 4.6 | [52 km NNW of Pante Makasar, Timor Leste](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug40) | 2026-12-06 13:50 | 127 km |
 
-[Full report](data/2026/12/2026-12-05.md)
+[Full report](data/2026/12/2026-12-06.md)
