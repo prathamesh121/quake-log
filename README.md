@@ -11,19 +11,19 @@ node scripts/update.mjs
 ```
 
 <!-- latest -->
-## Last 24 hours (2026-12-08): 54 quakes
+## Last 24 hours (2026-12-08): 36 quakes
 
 | # | Mag | Location | Time (UTC) | Depth |
 |---|---|---|---|---|
 | 1 | 5.0 | [120 km SSW of Kokopo, Papua New Guinea](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugxt) | 2026-12-08 05:12 | 57 km |
 | 2 | 5.0 | [180 km SE of Hihifo, Tonga](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugx6) | 2026-12-08 01:28 | 10 km |
 | 3 | 5.0 | [18 km NNE of Labuan Lombok, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugww) | 2026-12-08 01:03 | 10 km |
-| 4 | 5.0 | [133 km ENE of Diego de Almagro, Chile](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug9m) | 2026-12-07 13:12 | 107 km |
-| 5 | 4.9 | [175 km NE of Lospalos, Timor Leste](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugxw) | 2026-12-08 05:55 | 138 km |
-| 6 | 4.9 | [174 km NNW of Sola, Vanuatu](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugxm) | 2026-12-08 04:18 | 209 km |
-| 7 | 4.9 | [180 km NW of Port-Olry, Vanuatu](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug9d) | 2026-12-07 11:08 | 10 km |
-| 8 | 4.8 | [100 km ESE of Madang, Papua New Guinea](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug9g) | 2026-12-07 12:14 | 104 km |
-| 9 | 4.7 | [87 km SSE of Hihifo, Tonga](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugxs) | 2026-12-08 05:06 | 10 km |
-| 10 | 4.7 | [122 km NNE of Caluula, Somalia](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugpu) | 2026-12-07 15:23 | 10 km |
+| 4 | 4.9 | [175 km NE of Lospalos, Timor Leste](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugxw) | 2026-12-08 05:55 | 138 km |
+| 5 | 4.9 | [174 km NNW of Sola, Vanuatu](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugxm) | 2026-12-08 04:18 | 209 km |
+| 6 | 4.7 | [87 km SSE of Hihifo, Tonga](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugxs) | 2026-12-08 05:06 | 10 km |
+| 7 | 4.6 | [82 km SE of Gorontalo, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh1e) | 2026-12-08 20:10 | 159 km |
+| 8 | 4.6 | [17 km S of Neochórion, Greece](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugyu) | 2026-12-08 11:07 | 10 km |
+| 9 | 4.5 | [148 km S of Severo-Kuril’sk, Russia](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugz7) | 2026-12-08 14:06 | 51 km |
+| 10 | 4.5 | [11 km SW of Camargo, Bolivia](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugyx) | 2026-12-08 11:59 | 325 km |
 
 [Full report](data/2026/12/2026-12-08.md)
