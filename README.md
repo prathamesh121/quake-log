@@ -11,19 +11,19 @@ node scripts/update.mjs
 ```
 
 <!-- latest -->
-## Last 24 hours (2026-12-08): 36 quakes
+## Last 24 hours (2026-12-09): 40 quakes
 
 | # | Mag | Location | Time (UTC) | Depth |
 |---|---|---|---|---|
-| 1 | 5.0 | [120 km SSW of Kokopo, Papua New Guinea](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugxt) | 2026-12-08 05:12 | 57 km |
-| 2 | 5.0 | [180 km SE of Hihifo, Tonga](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugx6) | 2026-12-08 01:28 | 10 km |
-| 3 | 5.0 | [18 km NNE of Labuan Lombok, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugww) | 2026-12-08 01:03 | 10 km |
-| 4 | 4.9 | [175 km NE of Lospalos, Timor Leste](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugxw) | 2026-12-08 05:55 | 138 km |
-| 5 | 4.9 | [174 km NNW of Sola, Vanuatu](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugxm) | 2026-12-08 04:18 | 209 km |
-| 6 | 4.7 | [87 km SSE of Hihifo, Tonga](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugxs) | 2026-12-08 05:06 | 10 km |
-| 7 | 4.6 | [82 km SE of Gorontalo, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh1e) | 2026-12-08 20:10 | 159 km |
-| 8 | 4.6 | [17 km S of Neochórion, Greece](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugyu) | 2026-12-08 11:07 | 10 km |
-| 9 | 4.5 | [148 km S of Severo-Kuril’sk, Russia](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugz7) | 2026-12-08 14:06 | 51 km |
-| 10 | 4.5 | [11 km SW of Camargo, Bolivia](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugyx) | 2026-12-08 11:59 | 325 km |
+| 1 | 5.9 | [western Indian-Antarctic Ridge](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh7x) | 2026-12-09 14:49 | 10 km |
+| 2 | 5.3 | [268 km SSE of Tabiauan, Philippines](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh77) | 2026-12-09 11:07 | 544 km |
+| 3 | 5.1 | [37 km S of Kimbe, Papua New Guinea](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhct) | 2026-12-09 21:41 | 102 km |
+| 4 | 5.1 | [25 km SSW of Lae, Papua New Guinea](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh6v) | 2026-12-09 09:08 | 24 km |
+| 5 | 5.0 | [61 km SSW of Trenggalek, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhb3) | 2026-12-09 18:01 | 64 km |
+| 6 | 4.6 | [80 km SSW of Lakatoro, Vanuatu](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhc0) | 2026-12-09 20:21 | 10 km |
+| 7 | 4.6 | [Rat Islands, Aleutian Islands, Alaska](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhb2) | 2026-12-09 17:56 | 17 km |
+| 8 | 4.6 | [79 km SE of Phek, India](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhau) | 2026-12-09 17:32 | 107 km |
+| 9 | 4.6 | [154 km WSW of Tual, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh70) | 2026-12-09 09:54 | 35 km |
+| 10 | 4.6 | [42 km NNW of Güiria, Venezuela](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh5u) | 2026-12-09 04:04 | 108 km |
 
-[Full report](data/2026/12/2026-12-08.md)
+[Full report](data/2026/12/2026-12-09.md)
