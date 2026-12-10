@@ -11,19 +11,19 @@ node scripts/update.mjs
 ```
 
 <!-- latest -->
-## Last 24 hours (2026-12-09): 40 quakes
+## Last 24 hours (2026-12-10): 43 quakes
 
 | # | Mag | Location | Time (UTC) | Depth |
 |---|---|---|---|---|
 | 1 | 5.9 | [western Indian-Antarctic Ridge](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh7x) | 2026-12-09 14:49 | 10 km |
 | 2 | 5.3 | [268 km SSE of Tabiauan, Philippines](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh77) | 2026-12-09 11:07 | 544 km |
-| 3 | 5.1 | [37 km S of Kimbe, Papua New Guinea](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhct) | 2026-12-09 21:41 | 102 km |
-| 4 | 5.1 | [25 km SSW of Lae, Papua New Guinea](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh6v) | 2026-12-09 09:08 | 24 km |
-| 5 | 5.0 | [61 km SSW of Trenggalek, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhb3) | 2026-12-09 18:01 | 64 km |
-| 6 | 4.6 | [80 km SSW of Lakatoro, Vanuatu](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhc0) | 2026-12-09 20:21 | 10 km |
-| 7 | 4.6 | [Rat Islands, Aleutian Islands, Alaska](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhb2) | 2026-12-09 17:56 | 17 km |
-| 8 | 4.6 | [79 km SE of Phek, India](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhau) | 2026-12-09 17:32 | 107 km |
-| 9 | 4.6 | [154 km WSW of Tual, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh70) | 2026-12-09 09:54 | 35 km |
-| 10 | 4.6 | [42 km NNW of Güiria, Venezuela](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh5u) | 2026-12-09 04:04 | 108 km |
+| 3 | 5.1 | [121 km WNW of Hihifo, Tonga](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhe5) | 2026-12-10 02:07 | 273 km |
+| 4 | 5.1 | [30 km S of Kimbe, Papua New Guinea](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhct) | 2026-12-09 21:41 | 99 km |
+| 5 | 5.1 | [25 km SSW of Lae, Papua New Guinea](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh6v) | 2026-12-09 09:08 | 24 km |
+| 6 | 5.0 | [Kermadec Islands, New Zealand](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhdh) | 2026-12-09 23:45 | 10 km |
+| 7 | 5.0 | [61 km SSW of Trenggalek, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhb3) | 2026-12-09 18:01 | 64 km |
+| 8 | 4.9 | [269 km ESE of Attu Station, Alaska](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhf7) | 2026-12-10 07:39 | 10 km |
+| 9 | 4.9 | [227 km NW of Port-Olry, Vanuatu](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhet) | 2026-12-10 05:09 | 10 km |
+| 10 | 4.6 | [80 km SSW of Lakatoro, Vanuatu](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhc0) | 2026-12-09 20:21 | 10 km |
 
-[Full report](data/2026/12/2026-12-09.md)
+[Full report](data/2026/12/2026-12-10.md)
