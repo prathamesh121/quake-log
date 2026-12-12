@@ -11,19 +11,19 @@ node scripts/update.mjs
 ```
 
 <!-- latest -->
-## Last 24 hours (2026-12-11): 41 quakes
+## Last 24 hours (2026-12-12): 38 quakes
 
 | # | Mag | Location | Time (UTC) | Depth |
 |---|---|---|---|---|
-| 1 | 5.1 | [Pulau Pulau Tanimbar, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhhj) | 2026-12-10 16:22 | 10 km |
-| 2 | 5.1 | [121 km WNW of Hihifo, Tonga](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhe5) | 2026-12-10 02:07 | 273 km |
-| 3 | 4.9 | [110 km E of Gualaquiza, Ecuador](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhgr) | 2026-12-10 13:16 | 10 km |
-| 4 | 4.9 | [269 km ESE of Attu Station, Alaska](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhf7) | 2026-12-10 07:39 | 10 km |
-| 5 | 4.9 | [227 km NW of Port-Olry, Vanuatu](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhet) | 2026-12-10 05:09 | 10 km |
-| 6 | 4.7 | [296 km S of Aqqan, China](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhj2) | 2026-12-10 18:01 | 10 km |
-| 7 | 4.7 | [44 km WNW of San Antonio de los Cobres, Argentina](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhhs) | 2026-12-10 16:56 | 192 km |
-| 8 | 4.6 | [19 km ENE of Caraballeda, Venezuela](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhkr) | 2026-12-10 21:21 | 10 km |
-| 9 | 4.5 | [289 km ESE of Levuka, Fiji](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhgd) | 2026-12-10 11:04 | 505 km |
-| 10 | 4.3 | [67 km WNW of Arauco, Chile](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5hr) | 2026-12-11 00:33 | 16 km |
+| 1 | 5.1 | [238 km W of Adak, Alaska](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5lg) | 2026-12-11 13:20 | 10 km | ⚠️
+| 2 | 5.0 | [178 km NW of Tobelo, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5s0) | 2026-12-12 01:20 | 35 km |
+| 3 | 5.0 | [104 km E of Tomioka, Japan](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ly) | 2026-12-11 15:53 | 30 km |
+| 4 | 5.0 | [77 km ENE of Mutsu, Japan](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ld) | 2026-12-11 12:58 | 89 km |
+| 5 | 4.9 | [12 km ESE of Bukid, Philippines](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5u2) | 2026-12-12 09:27 | 207 km |
+| 6 | 4.9 | [120 km SSE of Sarangani, Philippines](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5m4) | 2026-12-11 16:24 | 89 km |
+| 7 | 4.8 | [29 km SW of San Luqueño, Mexico](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5th) | 2026-12-12 07:59 | 82 km |
+| 8 | 4.7 | [16 km NE of Severo-Vostotchnyi Bank, Azerbaijan](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ta) | 2026-12-12 07:01 | 38 km |
+| 9 | 4.7 | [145 km S of Isangel, Vanuatu](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5p8) | 2026-12-11 19:02 | 35 km |
+| 10 | 4.6 | [247 km SSW of Cilacap, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5sj) | 2026-12-12 03:25 | 10 km |
 
-[Full report](data/2026/12/2026-12-11.md)
+[Full report](data/2026/12/2026-12-12.md)
