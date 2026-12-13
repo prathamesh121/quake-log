@@ -11,7 +11,7 @@ node scripts/update.mjs
 ```
 
 <!-- latest -->
-## Last 24 hours (2026-12-13): 54 quakes
+## Last 24 hours (2026-12-13): 61 quakes
 
 | # | Mag | Location | Time (UTC) | Depth |
 |---|---|---|---|---|
