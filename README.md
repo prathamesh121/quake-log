@@ -11,19 +11,19 @@ node scripts/update.mjs
 ```
 
 <!-- latest -->
-## Last 24 hours (2026-12-12): 38 quakes
+## Last 24 hours (2026-12-13): 53 quakes
 
 | # | Mag | Location | Time (UTC) | Depth |
 |---|---|---|---|---|
-| 1 | 5.1 | [238 km W of Adak, Alaska](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5lg) | 2026-12-11 13:20 | 10 km | ⚠️
-| 2 | 5.0 | [178 km NW of Tobelo, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5s0) | 2026-12-12 01:20 | 35 km |
-| 3 | 5.0 | [104 km E of Tomioka, Japan](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ly) | 2026-12-11 15:53 | 30 km |
-| 4 | 5.0 | [77 km ENE of Mutsu, Japan](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ld) | 2026-12-11 12:58 | 89 km |
-| 5 | 4.9 | [12 km ESE of Bukid, Philippines](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5u2) | 2026-12-12 09:27 | 207 km |
-| 6 | 4.9 | [120 km SSE of Sarangani, Philippines](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5m4) | 2026-12-11 16:24 | 89 km |
-| 7 | 4.8 | [29 km SW of San Luqueño, Mexico](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5th) | 2026-12-12 07:59 | 82 km |
-| 8 | 4.7 | [16 km NE of Severo-Vostotchnyi Bank, Azerbaijan](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ta) | 2026-12-12 07:01 | 38 km |
-| 9 | 4.7 | [145 km S of Isangel, Vanuatu](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5p8) | 2026-12-11 19:02 | 35 km |
-| 10 | 4.6 | [247 km SSW of Cilacap, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5sj) | 2026-12-12 03:25 | 10 km |
+| 1 | 5.4 | [199 km NW of Tobelo, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ua) | 2026-12-12 11:20 | 51 km |
+| 2 | 5.3 | [south of the Fiji Islands](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ws) | 2026-12-12 21:52 | 514 km |
+| 3 | 5.2 | [129 km ENE of Mocímboa, Mozambique](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5u9) | 2026-12-12 11:17 | 10 km |
+| 4 | 5.1 | [Reykjanes Ridge](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ur) | 2026-12-12 13:09 | 10 km |
+| 5 | 5.0 | [178 km NW of Tobelo, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5s0) | 2026-12-12 01:20 | 35 km |
+| 6 | 4.9 | [41 km WSW of Panguna, Papua New Guinea](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5wj) | 2026-12-12 20:37 | 125 km |
+| 7 | 4.9 | [196 km NNW of Houma, Tonga](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5vj) | 2026-12-12 15:35 | 272 km |
+| 8 | 4.9 | [12 km ESE of Bukid, Philippines](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5u2) | 2026-12-12 09:27 | 207 km |
+| 9 | 4.8 | [131 km WSW of Nikolski, Alaska](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5wn) | 2026-12-12 21:22 | 49 km |
+| 10 | 4.8 | [Reykjanes Ridge](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5v3) | 2026-12-12 14:02 | 10 km |
 
-[Full report](data/2026/12/2026-12-12.md)
+[Full report](data/2026/12/2026-12-13.md)
