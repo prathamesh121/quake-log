@@ -11,7 +11,7 @@ node scripts/update.mjs
 ```
 
 <!-- latest -->
-## Last 24 hours (2026-12-13): 53 quakes
+## Last 24 hours (2026-12-13): 54 quakes
 
 | # | Mag | Location | Time (UTC) | Depth |
 |---|---|---|---|---|
@@ -19,11 +19,11 @@ node scripts/update.mjs
 | 2 | 5.3 | [south of the Fiji Islands](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ws) | 2026-12-12 21:52 | 514 km |
 | 3 | 5.2 | [129 km ENE of Mocímboa, Mozambique](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5u9) | 2026-12-12 11:17 | 10 km |
 | 4 | 5.1 | [Reykjanes Ridge](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ur) | 2026-12-12 13:09 | 10 km |
-| 5 | 5.0 | [178 km NW of Tobelo, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5s0) | 2026-12-12 01:20 | 35 km |
-| 6 | 4.9 | [41 km WSW of Panguna, Papua New Guinea](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5wj) | 2026-12-12 20:37 | 125 km |
-| 7 | 4.9 | [196 km NNW of Houma, Tonga](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5vj) | 2026-12-12 15:35 | 272 km |
-| 8 | 4.9 | [12 km ESE of Bukid, Philippines](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5u2) | 2026-12-12 09:27 | 207 km |
-| 9 | 4.8 | [131 km WSW of Nikolski, Alaska](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5wn) | 2026-12-12 21:22 | 49 km |
-| 10 | 4.8 | [Reykjanes Ridge](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5v3) | 2026-12-12 14:02 | 10 km |
+| 5 | 5.0 | [Mariana Islands region](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5xh) | 2026-12-13 01:15 | 150 km |
+| 6 | 4.9 | [28 km SSW of Mendi, Papua New Guinea](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5xn) | 2026-12-13 01:51 | 10 km |
+| 7 | 4.9 | [41 km WSW of Panguna, Papua New Guinea](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5wj) | 2026-12-12 20:37 | 125 km |
+| 8 | 4.9 | [196 km NNW of Houma, Tonga](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5vj) | 2026-12-12 15:35 | 272 km |
+| 9 | 4.9 | [12 km ESE of Bukid, Philippines](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5u2) | 2026-12-12 09:27 | 207 km |
+| 10 | 4.8 | [131 km WSW of Nikolski, Alaska](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5wn) | 2026-12-12 21:22 | 49 km |
 
 [Full report](data/2026/12/2026-12-13.md)
