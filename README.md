@@ -11,19 +11,19 @@ node scripts/update.mjs
 ```
 
 <!-- latest -->
-## Last 24 hours (2026-12-13): 61 quakes
+## Last 24 hours (2026-12-14): 51 quakes
 
 | # | Mag | Location | Time (UTC) | Depth |
 |---|---|---|---|---|
-| 1 | 5.4 | [199 km NW of Tobelo, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ua) | 2026-12-12 11:20 | 51 km |
-| 2 | 5.3 | [south of the Fiji Islands](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ws) | 2026-12-12 21:52 | 514 km |
-| 3 | 5.2 | [129 km ENE of Mocímboa, Mozambique](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5u9) | 2026-12-12 11:17 | 10 km |
-| 4 | 5.1 | [Reykjanes Ridge](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ur) | 2026-12-12 13:09 | 10 km |
-| 5 | 5.0 | [Mariana Islands region](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5xh) | 2026-12-13 01:15 | 150 km |
-| 6 | 4.9 | [28 km SSW of Mendi, Papua New Guinea](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5xn) | 2026-12-13 01:51 | 10 km |
-| 7 | 4.9 | [41 km WSW of Panguna, Papua New Guinea](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5wj) | 2026-12-12 20:37 | 125 km |
-| 8 | 4.9 | [196 km NNW of Houma, Tonga](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5vj) | 2026-12-12 15:35 | 272 km |
-| 9 | 4.9 | [12 km ESE of Bukid, Philippines](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5u2) | 2026-12-12 09:27 | 207 km |
-| 10 | 4.8 | [131 km WSW of Nikolski, Alaska](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5wn) | 2026-12-12 21:22 | 49 km |
+| 1 | 5.4 | [73 km ENE of Dingxi, China](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t) | 2026-12-13 21:13 | 10 km |
+| 2 | 5.4 | [266 km ESE of Attu Station, Alaska](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61d) | 2026-12-13 19:45 | 10 km |
+| 3 | 5.2 | [77 km ENE of Hihifo, Tonga](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u62m) | 2026-12-14 02:09 | 10 km |
+| 4 | 5.2 | [5 km ESE of Santa Catarina Roatina, Mexico](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61z) | 2026-12-13 22:09 | 10 km |
+| 5 | 5.1 | [144 km ESE of Kimbe, Papua New Guinea](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u616) | 2026-12-13 18:15 | 10 km |
+| 6 | 5.1 | [15 km SW of Lata, Solomon Islands](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5za) | 2026-12-13 08:39 | 10 km |
+| 7 | 5.0 | [212 km ESE of Yigo Village, Guam](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5zg) | 2026-12-13 08:55 | 10 km |
+| 8 | 4.9 | [South Sandwich Islands region](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u62v) | 2026-12-14 03:07 | 10 km |
+| 9 | 4.8 | [150 km W of Houma, Tonga](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u612) | 2026-12-13 17:13 | 233 km |
+| 10 | 4.7 | [19 km WNW of Ōtsuchi, Japan](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u611) | 2026-12-13 16:53 | 66 km |
 
-[Full report](data/2026/12/2026-12-13.md)
+[Full report](data/2026/12/2026-12-14.md)
