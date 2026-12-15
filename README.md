@@ -11,19 +11,19 @@ node scripts/update.mjs
 ```
 
 <!-- latest -->
-## Last 24 hours (2026-12-14): 51 quakes
+## Last 24 hours (2026-12-15): 39 quakes
 
 | # | Mag | Location | Time (UTC) | Depth |
 |---|---|---|---|---|
-| 1 | 5.4 | [73 km ENE of Dingxi, China](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t) | 2026-12-13 21:13 | 10 km |
-| 2 | 5.4 | [266 km ESE of Attu Station, Alaska](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61d) | 2026-12-13 19:45 | 10 km |
-| 3 | 5.2 | [77 km ENE of Hihifo, Tonga](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u62m) | 2026-12-14 02:09 | 10 km |
-| 4 | 5.2 | [5 km ESE of Santa Catarina Roatina, Mexico](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61z) | 2026-12-13 22:09 | 10 km |
-| 5 | 5.1 | [144 km ESE of Kimbe, Papua New Guinea](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u616) | 2026-12-13 18:15 | 10 km |
-| 6 | 5.1 | [15 km SW of Lata, Solomon Islands](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5za) | 2026-12-13 08:39 | 10 km |
-| 7 | 5.0 | [212 km ESE of Yigo Village, Guam](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5zg) | 2026-12-13 08:55 | 10 km |
-| 8 | 4.9 | [South Sandwich Islands region](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u62v) | 2026-12-14 03:07 | 10 km |
-| 9 | 4.8 | [150 km W of Houma, Tonga](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u612) | 2026-12-13 17:13 | 233 km |
-| 10 | 4.7 | [19 km WNW of Ōtsuchi, Japan](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u611) | 2026-12-13 16:53 | 66 km |
+| 1 | 5.7 | [46 km ENE of Ossora, Russia](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63y) | 2026-12-14 10:08 | 10 km |
+| 2 | 5.2 | [103 km SE of Vilyuchinsk, Russia](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u64g) | 2026-12-14 14:53 | 48 km |
+| 3 | 4.9 | [236 km E of Inhambane, Mozambique](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63f) | 2026-12-14 06:41 | 10 km |
+| 4 | 4.8 | [68 km E of Ossora, Russia](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u699) | 2026-12-15 02:54 | 10 km |
+| 5 | 4.8 | [Mid-Indian Ridge](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u66z) | 2026-12-14 21:03 | 10 km |
+| 6 | 4.8 | [Carlsberg Ridge](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63t) | 2026-12-14 09:00 | 10 km |
+| 7 | 4.8 | [211 km SSE of Tateyama, Japan](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63r) | 2026-12-14 08:56 | 53 km |
+| 8 | 4.7 | [14 km W of Sarangani, Philippines](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u694) | 2026-12-15 02:25 | 78 km |
+| 9 | 4.7 | [161 km ESE of Taira, Japan](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u693) | 2026-12-15 02:19 | 10 km |
+| 10 | 4.6 | [271 km ESE of Attu Station, Alaska](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u67d) | 2026-12-14 21:54 | 10 km |
 
-[Full report](data/2026/12/2026-12-14.md)
+[Full report](data/2026/12/2026-12-15.md)
