@@ -11,19 +11,19 @@ node scripts/update.mjs
 ```
 
 <!-- latest -->
-## Last 24 hours (2026-12-15): 33 quakes
+## Last 24 hours (2026-12-16): 46 quakes
 
 | # | Mag | Location | Time (UTC) | Depth |
 |---|---|---|---|---|
-| 1 | 5.3 | [52 km ENE of Ossora, Russia](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6a3) | 2026-12-15 06:21 | 10 km |
-| 2 | 5.2 | [103 km SE of Vilyuchinsk, Russia](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u64g) | 2026-12-14 14:53 | 48 km |
-| 3 | 4.9 | [3 km WNW of Nuing, Philippines](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6br) | 2026-12-15 13:11 | 54 km |
-| 4 | 4.8 | [48 km E of Ossora, Russia](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ac) | 2026-12-15 08:08 | 28 km |
-| 5 | 4.8 | [68 km E of Ossora, Russia](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u699) | 2026-12-15 02:54 | 10 km |
-| 6 | 4.8 | [Mid-Indian Ridge](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u66z) | 2026-12-14 21:03 | 10 km |
-| 7 | 4.7 | [125 km WNW of Ternate, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u69t) | 2026-12-15 05:15 | 40 km |
-| 8 | 4.7 | [14 km W of Sarangani, Philippines](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u694) | 2026-12-15 02:25 | 78 km |
-| 9 | 4.7 | [161 km ESE of Taira, Japan](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u693) | 2026-12-15 02:19 | 10 km |
-| 10 | 4.6 | [97 km WSW of Abra Pampa, Argentina](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6a6) | 2026-12-15 06:43 | 235 km |
+| 1 | 5.7 | [Bonin Islands, Japan region](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6fx) | 2026-12-16 01:00 | 567 km |
+| 2 | 5.4 | [91 km SW of El Palmarcito, Mexico](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6hb) | 2026-12-16 05:59 | 48 km |
+| 3 | 5.3 | [24 km NW of Norsup, Vanuatu](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6e1) | 2026-12-15 19:12 | 34 km |
+| 4 | 5.2 | [South Sandwich Islands region](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6bw) | 2026-12-15 14:11 | 114 km |
+| 5 | 5.0 | [150 km ENE of Santa Cruz das Flores, Portugal](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6h6) | 2026-12-16 04:53 | 10 km |
+| 6 | 4.9 | [271 km SSW of Pagar Alam, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6bu) | 2026-12-15 14:05 | 10 km |
+| 7 | 4.9 | [3 km WNW of Nuing, Philippines](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6br) | 2026-12-15 13:11 | 54 km |
+| 8 | 4.8 | [Bonin Islands, Japan region](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6dl) | 2026-12-15 17:52 | 10 km |
+| 9 | 4.8 | [48 km E of Ossora, Russia](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ac) | 2026-12-15 08:08 | 28 km |
+| 10 | 4.7 | [92 km SE of Gul’cha, Kyrgyzstan](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6dw) | 2026-12-15 18:54 | 10 km |
 
-[Full report](data/2026/12/2026-12-15.md)
+[Full report](data/2026/12/2026-12-16.md)
