@@ -11,7 +11,7 @@ node scripts/update.mjs
 ```
 
 <!-- latest -->
-## Last 24 hours (2026-12-17): 41 quakes
+## Last 24 hours (2026-12-17): 44 quakes
 
 | # | Mag | Location | Time (UTC) | Depth |
 |---|---|---|---|---|
@@ -20,10 +20,10 @@ node scripts/update.mjs
 | 3 | 5.0 | [south of Africa](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6rk) | 2026-12-17 08:18 | 10 km |
 | 4 | 4.9 | [55 km ENE of Ossora, Russia](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6nv) | 2026-12-16 23:36 | 10 km |
 | 5 | 4.9 | [64 km NE of Ossora, Russia](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6m1) | 2026-12-16 20:49 | 10 km |
-| 6 | 4.8 | [167 km SSE of King Cove, Alaska](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6s0) | 2026-12-17 10:25 | 10 km |
-| 7 | 4.8 | [268 km SSW of Severo-Kuril’sk, Russia](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6k3) | 2026-12-16 17:27 | 63 km |
+| 6 | 4.8 | [94 km N of Ruteng, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6td) | 2026-12-17 15:42 | 10 km |
+| 7 | 4.8 | [167 km SSE of King Cove, Alaska](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6s0) | 2026-12-17 10:25 | 10 km |
 | 8 | 4.7 | [174 km SSE of Alo, Wallis and Futuna](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6rt) | 2026-12-17 09:27 | 419 km |
 | 9 | 4.6 | [58 km ENE of Ossora, Russia](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6md) | 2026-12-16 21:05 | 10 km |
-| 10 | 4.3 | [33 km ENE of Camiña, Chile](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6r1) | 2026-12-17 05:27 | 117 km |
+| 10 | 4.5 | [Bonin Islands, Japan region](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6uf) | 2026-12-17 16:53 | 511 km |
 
 [Full report](data/2026/12/2026-12-17.md)
