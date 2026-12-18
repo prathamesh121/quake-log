@@ -11,19 +11,19 @@ node scripts/update.mjs
 ```
 
 <!-- latest -->
-## Last 24 hours (2026-12-17): 44 quakes
+## Last 24 hours (2026-12-18): 41 quakes
 
 | # | Mag | Location | Time (UTC) | Depth |
 |---|---|---|---|---|
-| 1 | 5.7 | [Rat Islands, Aleutian Islands, Alaska](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6me) | 2026-12-16 21:13 | 146 km | ⚠️
-| 2 | 5.1 | [80 km N of Ruteng, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6t1) | 2026-12-17 14:36 | 13 km |
-| 3 | 5.0 | [south of Africa](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6rk) | 2026-12-17 08:18 | 10 km |
-| 4 | 4.9 | [55 km ENE of Ossora, Russia](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6nv) | 2026-12-16 23:36 | 10 km |
-| 5 | 4.9 | [64 km NE of Ossora, Russia](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6m1) | 2026-12-16 20:49 | 10 km |
-| 6 | 4.8 | [94 km N of Ruteng, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6td) | 2026-12-17 15:42 | 10 km |
-| 7 | 4.8 | [167 km SSE of King Cove, Alaska](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6s0) | 2026-12-17 10:25 | 10 km |
-| 8 | 4.7 | [174 km SSE of Alo, Wallis and Futuna](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6rt) | 2026-12-17 09:27 | 419 km |
-| 9 | 4.6 | [58 km ENE of Ossora, Russia](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6md) | 2026-12-16 21:05 | 10 km |
-| 10 | 4.5 | [Bonin Islands, Japan region](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6uf) | 2026-12-17 16:53 | 511 km |
+| 1 | 7.1 | [East of Hokkaido, Japan](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727) | 2026-12-18 12:54 | 80 km | ⚠️
+| 2 | 5.9 | [76 km SSW of Ende, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6yx) | 2026-12-18 07:06 | 104 km |
+| 3 | 5.2 | [52 km ENE of Ossora, Russia](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ya) | 2026-12-18 03:45 | 10 km |
+| 4 | 5.2 | [59 km ENE of Ossora, Russia](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6y7) | 2026-12-18 03:11 | 10 km |
+| 5 | 4.9 | [100 km SSE of Lorengau, Papua New Guinea](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u72g) | 2026-12-18 13:23 | 10 km |
+| 6 | 4.9 | [180 km S of Lata, Solomon Islands](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u71l) | 2026-12-18 08:57 | 10 km |
+| 7 | 4.8 | [296 km S of Sigatoka, Fiji](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u71r) | 2026-12-18 10:13 | 10 km |
+| 8 | 4.8 | [98 km WNW of Kirakira, Solomon Islands](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ye) | 2026-12-18 04:21 | 60 km |
+| 9 | 4.8 | [South Sandwich Islands region](https://earthquake.usgs.gov/earthquakes/eventpage/usd001616m) | 2026-12-17 18:57 | 104 km |
+| 10 | 4.6 | [south of the Fiji Islands](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6yw) | 2026-12-18 06:52 | 524 km |
 
-[Full report](data/2026/12/2026-12-17.md)
+[Full report](data/2026/12/2026-12-18.md)
