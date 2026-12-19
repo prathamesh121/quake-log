@@ -11,19 +11,19 @@ node scripts/update.mjs
 ```
 
 <!-- latest -->
-## Last 24 hours (2026-12-18): 41 quakes
+## Last 24 hours (2026-12-19): 43 quakes
 
 | # | Mag | Location | Time (UTC) | Depth |
 |---|---|---|---|---|
-| 1 | 7.1 | [East of Hokkaido, Japan](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727) | 2026-12-18 12:54 | 80 km | ⚠️
-| 2 | 5.9 | [76 km SSW of Ende, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6yx) | 2026-12-18 07:06 | 104 km |
-| 3 | 5.2 | [52 km ENE of Ossora, Russia](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ya) | 2026-12-18 03:45 | 10 km |
-| 4 | 5.2 | [59 km ENE of Ossora, Russia](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6y7) | 2026-12-18 03:11 | 10 km |
-| 5 | 4.9 | [100 km SSE of Lorengau, Papua New Guinea](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u72g) | 2026-12-18 13:23 | 10 km |
-| 6 | 4.9 | [180 km S of Lata, Solomon Islands](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u71l) | 2026-12-18 08:57 | 10 km |
-| 7 | 4.8 | [296 km S of Sigatoka, Fiji](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u71r) | 2026-12-18 10:13 | 10 km |
-| 8 | 4.8 | [98 km WNW of Kirakira, Solomon Islands](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ye) | 2026-12-18 04:21 | 60 km |
-| 9 | 4.8 | [South Sandwich Islands region](https://earthquake.usgs.gov/earthquakes/eventpage/usd001616m) | 2026-12-17 18:57 | 104 km |
-| 10 | 4.6 | [south of the Fiji Islands](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6yw) | 2026-12-18 06:52 | 524 km |
+| 1 | 5.7 | [252 km SE of Masohi, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78j) | 2026-12-19 06:03 | 10 km |
+| 2 | 5.6 | [244 km N of Saipan, Northern Mariana Islands](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76p) | 2026-12-18 22:28 | 113 km |
+| 3 | 5.5 | [56 km S of Champerico, Guatemala](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78e) | 2026-12-19 04:56 | 35 km |
+| 4 | 5.5 | [central Mid-Atlantic Ridge](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u75e) | 2026-12-18 19:42 | 10 km |
+| 5 | 5.3 | [45 km SSE of Champerico, Guatemala](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78b) | 2026-12-19 04:12 | 35 km |
+| 6 | 5.1 | [100 km W of El Aguilar, Argentina](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76t) | 2026-12-18 22:38 | 203 km |
+| 7 | 5.0 | [central Mid-Atlantic Ridge](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u775) | 2026-12-18 23:00 | 10 km |
+| 8 | 5.0 | [57 km WSW of Puerto Madero, Mexico](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76d) | 2026-12-18 22:11 | 86 km |
+| 9 | 4.9 | [17 km WSW of Charikar, Afghanistan](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u77a) | 2026-12-18 23:21 | 10 km |
+| 10 | 4.6 | [43 km SE of Astypálaia, Greece](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u79f) | 2026-12-19 08:30 | 128 km |
 
-[Full report](data/2026/12/2026-12-18.md)
+[Full report](data/2026/12/2026-12-19.md)
