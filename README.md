@@ -11,7 +11,7 @@ node scripts/update.mjs
 ```
 
 <!-- latest -->
-## Last 24 hours (2026-12-19): 43 quakes
+## Last 24 hours (2026-12-19): 47 quakes
 
 | # | Mag | Location | Time (UTC) | Depth |
 |---|---|---|---|---|
@@ -23,7 +23,7 @@ node scripts/update.mjs
 | 6 | 5.1 | [100 km W of El Aguilar, Argentina](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76t) | 2026-12-18 22:38 | 203 km |
 | 7 | 5.0 | [central Mid-Atlantic Ridge](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u775) | 2026-12-18 23:00 | 10 km |
 | 8 | 5.0 | [57 km WSW of Puerto Madero, Mexico](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76d) | 2026-12-18 22:11 | 86 km |
-| 9 | 4.9 | [17 km WSW of Charikar, Afghanistan](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u77a) | 2026-12-18 23:21 | 10 km |
-| 10 | 4.6 | [43 km SE of Astypálaia, Greece](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u79f) | 2026-12-19 08:30 | 128 km |
+| 9 | 4.9 | [294 km E of Levuka, Fiji](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7af) | 2026-12-19 14:43 | 525 km |
+| 10 | 4.9 | [17 km WSW of Charikar, Afghanistan](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u77a) | 2026-12-18 23:21 | 10 km |
 
 [Full report](data/2026/12/2026-12-19.md)
