@@ -11,19 +11,19 @@ node scripts/update.mjs
 ```
 
 <!-- latest -->
-## Last 24 hours (2026-12-20): 48 quakes
+## Last 24 hours (2026-12-21): 39 quakes
 
 | # | Mag | Location | Time (UTC) | Depth |
 |---|---|---|---|---|
-| 1 | 5.8 | [South Sandwich Islands region](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ci) | 2026-12-20 01:00 | 10 km |
-| 2 | 5.8 | [34 km ESE of Erciş, Turkey](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn) | 2026-12-19 21:36 | 10 km |
-| 3 | 5.4 | [northern Mid-Atlantic Ridge](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ea) | 2026-12-20 08:56 | 10 km |
-| 4 | 5.2 | [185 km NE of Neiafu, Tonga](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7f6) | 2026-12-20 13:09 | 10 km |
-| 5 | 4.9 | [146 km WSW of Ternate, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7e5) | 2026-12-20 08:16 | 35 km |
-| 6 | 4.9 | [southeast of Easter Island](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7e2) | 2026-12-20 08:01 | 10 km |
-| 7 | 4.9 | [6 km E of Corinto, Nicaragua](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7dn) | 2026-12-20 05:48 | 123 km |
-| 8 | 4.9 | [Southwest Indian Ridge](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7da) | 2026-12-20 04:01 | 10 km |
-| 9 | 4.8 | [43 km S of Guisa, Cuba](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7cg) | 2026-12-20 00:32 | 10 km |
-| 10 | 4.7 | [60 km E of Madang, Papua New Guinea](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ep) | 2026-12-20 10:40 | 144 km |
+| 1 | 5.3 | [32 km ESE of Erciş, Turkey](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7lg) | 2026-12-21 12:40 | 10 km |
+| 2 | 5.0 | [8 km NE of La Cocha, Argentina](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7kb) | 2026-12-21 07:23 | 10 km |
+| 3 | 4.9 | [28 km W of Liuli, Tanzania](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7n8) | 2026-12-21 16:53 | 10 km |
+| 4 | 4.9 | [132 km NW of Neiafu, Tonga](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ir) | 2026-12-21 01:48 | 205 km |
+| 5 | 4.8 | [150 km NW of Puerto Villamil, Ecuador](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ic) | 2026-12-21 00:06 | 10 km |
+| 6 | 4.6 | [15 km S of Ōarai, Japan](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7k7) | 2026-12-21 06:54 | 40 km |
+| 7 | 4.5 | [20 km SE of Ōfunato, Japan](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7lr) | 2026-12-21 13:15 | 57 km |
+| 8 | 4.5 | [85 km SSW of Finschhafen, Papua New Guinea](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7j0) | 2026-12-21 04:11 | 47 km |
+| 9 | 4.4 | [176 km W of Neiafu, Tonga](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7kg) | 2026-12-21 08:00 | 264 km |
+| 10 | 4.4 | [16 km SE of Aktash, Russia](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7in) | 2026-12-21 01:19 | 10 km |
 
-[Full report](data/2026/12/2026-12-20.md)
+[Full report](data/2026/12/2026-12-21.md)
