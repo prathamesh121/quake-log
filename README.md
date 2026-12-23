@@ -11,16 +11,16 @@ node scripts/update.mjs
 ```
 
 <!-- latest -->
-## Last 24 hours (2026-12-23): 35 quakes
+## Last 24 hours (2026-12-23): 37 quakes
 
 | # | Mag | Location | Time (UTC) | Depth |
 |---|---|---|---|---|
-| 1 | 5.4 | [120 km S of Akureyri, Iceland](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7xj) | 2026-12-22 17:43 | 10 km |
+| 1 | 5.3 | [South Sandwich Islands region](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u83r) | 2026-12-23 16:21 | 35 km |
 | 2 | 5.2 | [229 km SE of Hihifo, Tonga](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7y7) | 2026-12-22 20:21 | 10 km |
 | 3 | 5.0 | [Southwest Indian Ridge](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u837) | 2026-12-23 14:38 | 10 km |
 | 4 | 5.0 | [north of Svalbard](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u82u) | 2026-12-23 13:06 | 10 km |
-| 5 | 4.9 | [south of the Fiji Islands](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u81e) | 2026-12-23 07:10 | 522 km |
-| 6 | 4.8 | [2 km WNW of Agrón, Spain](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7x6) | 2026-12-22 16:32 | 7 km |
+| 5 | 4.9 | [71 km SSE of Copiapó, Chile](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u83i) | 2026-12-23 15:57 | 89 km |
+| 6 | 4.9 | [south of the Fiji Islands](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u81e) | 2026-12-23 07:10 | 522 km |
 | 7 | 4.7 | [7 km SE of El Cacao, Panama](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u804) | 2026-12-23 00:45 | 10 km |
 | 8 | 4.7 | [62 km NW of Abra Pampa, Argentina](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7zv) | 2026-12-23 00:05 | 267 km |
 | 9 | 4.7 | [152 km WSW of Santa Genoveva de Docordó, Colombia](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7y1) | 2026-12-22 19:55 | 10 km |
