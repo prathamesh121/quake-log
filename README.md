@@ -11,19 +11,19 @@ node scripts/update.mjs
 ```
 
 <!-- latest -->
-## Last 24 hours (2026-12-23): 37 quakes
+## Last 24 hours (2026-12-24): 44 quakes
 
 | # | Mag | Location | Time (UTC) | Depth |
 |---|---|---|---|---|
-| 1 | 5.3 | [South Sandwich Islands region](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u83r) | 2026-12-23 16:21 | 35 km |
-| 2 | 5.2 | [229 km SE of Hihifo, Tonga](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7y7) | 2026-12-22 20:21 | 10 km |
-| 3 | 5.0 | [Southwest Indian Ridge](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u837) | 2026-12-23 14:38 | 10 km |
-| 4 | 5.0 | [north of Svalbard](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u82u) | 2026-12-23 13:06 | 10 km |
-| 5 | 4.9 | [71 km SSE of Copiapó, Chile](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u83i) | 2026-12-23 15:57 | 89 km |
-| 6 | 4.9 | [south of the Fiji Islands](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u81e) | 2026-12-23 07:10 | 522 km |
-| 7 | 4.7 | [7 km SE of El Cacao, Panama](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u804) | 2026-12-23 00:45 | 10 km |
-| 8 | 4.7 | [62 km NW of Abra Pampa, Argentina](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7zv) | 2026-12-23 00:05 | 267 km |
-| 9 | 4.7 | [152 km WSW of Santa Genoveva de Docordó, Colombia](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7y1) | 2026-12-22 19:55 | 10 km |
-| 10 | 4.6 | [99 km E of La Tirana, Chile](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u820) | 2026-12-23 09:11 | 123 km |
+| 1 | 5.4 | [Pacific-Antarctic Ridge](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u89z) | 2026-12-24 05:55 | 10 km |
+| 2 | 5.3 | [76 km SSE of Pondaguitan, Philippines](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8bk) | 2026-12-24 14:37 | 115 km |
+| 3 | 5.3 | [South Sandwich Islands region](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u83r) | 2026-12-23 16:21 | 35 km |
+| 4 | 5.2 | [78 km WSW of Tuapejat, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8bi) | 2026-12-24 14:22 | 10 km |
+| 5 | 5.1 | [88 km SE of Shinmachi, Japan](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u89g) | 2026-12-24 04:06 | 42 km |
+| 6 | 5.1 | [124 km S of Kokopo, Papua New Guinea](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u85u) | 2026-12-23 20:12 | 10 km |
+| 7 | 5.0 | [south of the Fiji Islands](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8b6) | 2026-12-24 12:47 | 531 km |
+| 8 | 5.0 | [31 km N of Port-Olry, Vanuatu](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u87h) | 2026-12-23 22:20 | 76 km |
+| 9 | 4.9 | [71 km SSE of Copiapó, Chile](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u83i) | 2026-12-23 15:57 | 89 km |
+| 10 | 4.8 | [15 km NNE of Netrakona, Bangladesh](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u89s) | 2026-12-24 05:23 | 10 km |
 
-[Full report](data/2026/12/2026-12-23.md)
+[Full report](data/2026/12/2026-12-24.md)
