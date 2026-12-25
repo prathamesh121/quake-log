@@ -11,19 +11,19 @@ node scripts/update.mjs
 ```
 
 <!-- latest -->
-## Last 24 hours (2026-12-25): 34 quakes
+## Last 24 hours (2026-12-25): 51 quakes
 
 | # | Mag | Location | Time (UTC) | Depth |
 |---|---|---|---|---|
-| 1 | 5.1 | [173 km ESE of Gizo, Solomon Islands](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8fv) | 2026-12-25 09:16 | 10 km |
-| 2 | 5.0 | [South Sandwich Islands region](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8gw) | 2026-12-25 11:45 | 115 km |
-| 3 | 4.9 | [135 km SW of Puerto Madero, Mexico](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8i2) | 2026-12-25 15:18 | 10 km |
-| 4 | 4.8 | [17 km WSW of Orkney, South Africa](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ek) | 2026-12-25 02:47 | 10 km |
-| 5 | 4.8 | [2 km S of Yamato, Japan](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8dl) | 2026-12-24 23:00 | 107 km |
-| 6 | 4.5 | [93 km SSW of Atocha, Bolivia](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ep) | 2026-12-25 03:29 | 236 km |
-| 7 | 4.4 | [117 km NNW of Hirara, Japan](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8fm) | 2026-12-25 08:26 | 10 km |
-| 8 | 4.3 | [297 km ESE of Attu Station, Alaska](https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zlpyqj) | 2026-12-25 05:03 | 1 km |
-| 9 | 4.1 | [35 km E of Yakutat, Alaska](https://earthquake.usgs.gov/earthquakes/eventpage/attqlyja) | 2026-12-25 15:47 | 8 km | ⚠️
-| 10 | 4.0 | [37 km E of Yakutat, Alaska](https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zmlkgb) | 2026-12-25 15:46 | 5 km |
+| 1 | 5.5 | [199 km N of Palu, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8jv) | 2026-12-25 21:52 | 35 km |
+| 2 | 5.1 | [173 km ESE of Gizo, Solomon Islands](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8fv) | 2026-12-25 09:16 | 10 km |
+| 3 | 5.0 | [South Sandwich Islands region](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8gw) | 2026-12-25 11:45 | 115 km |
+| 4 | 4.9 | [135 km SW of Puerto Madero, Mexico](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8i2) | 2026-12-25 15:18 | 10 km |
+| 5 | 4.8 | [17 km WSW of Orkney, South Africa](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ek) | 2026-12-25 02:47 | 10 km |
+| 6 | 4.5 | [74 km E of Kyzyl-Eshme, Kyrgyzstan](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8hq) | 2026-12-25 14:46 | 10 km |
+| 7 | 4.5 | [93 km SSW of Atocha, Bolivia](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ep) | 2026-12-25 03:29 | 236 km |
+| 8 | 4.4 | [280 km ESE of Attu Station, Alaska](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8k5) | 2026-12-25 22:33 | 10 km |
+| 9 | 4.4 | [230 km E of Levuka, Fiji](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8jq) | 2026-12-25 21:24 | 599 km |
+| 10 | 4.4 | [117 km NNW of Hirara, Japan](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8fm) | 2026-12-25 08:26 | 10 km |
 
 [Full report](data/2026/12/2026-12-25.md)
