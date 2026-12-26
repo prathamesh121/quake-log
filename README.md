@@ -11,7 +11,7 @@ node scripts/update.mjs
 ```
 
 <!-- latest -->
-## Last 24 hours (2026-12-26): 46 quakes
+## Last 24 hours (2026-12-26): 32 quakes
 
 | # | Mag | Location | Time (UTC) | Depth |
 |---|---|---|---|---|
@@ -19,11 +19,11 @@ node scripts/update.mjs
 | 2 | 5.1 | [0 km WNW of Yunjin, China](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8mq) | 2026-12-26 08:58 | 10 km |
 | 3 | 5.0 | [77 km WNW of Diego de Almagro, Chile](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8nl) | 2026-12-26 14:57 | 35 km |
 | 4 | 4.9 | [Mid-Indian Ridge](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8mi) | 2026-12-26 07:41 | 10 km |
-| 5 | 4.9 | [135 km SW of Puerto Madero, Mexico](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8i2) | 2026-12-25 15:18 | 10 km |
-| 6 | 4.6 | [49 km NNE of Chamba, India](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8mn) | 2026-12-26 08:56 | 22 km |
-| 7 | 4.6 | [183 km SE of Gizo, Solomon Islands](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ly) | 2026-12-26 05:05 | 10 km |
-| 8 | 4.6 | [23 km SE of Kushima, Japan](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8l1) | 2026-12-26 01:53 | 49 km |
-| 9 | 4.4 | [20 km SSW of Púcuro, Panama](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8mg) | 2026-12-26 07:17 | 32 km |
-| 10 | 4.4 | [280 km ESE of Attu Station, Alaska](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8k5) | 2026-12-25 22:33 | 10 km |
+| 5 | 4.6 | [49 km NNE of Chamba, India](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8mn) | 2026-12-26 08:56 | 22 km |
+| 6 | 4.6 | [183 km SE of Gizo, Solomon Islands](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ly) | 2026-12-26 05:05 | 10 km |
+| 7 | 4.6 | [23 km SE of Kushima, Japan](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8l1) | 2026-12-26 01:53 | 49 km |
+| 8 | 4.4 | [20 km SSW of Púcuro, Panama](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8mg) | 2026-12-26 07:17 | 32 km |
+| 9 | 4.4 | [280 km ESE of Attu Station, Alaska](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8k5) | 2026-12-25 22:33 | 10 km |
+| 10 | 4.4 | [230 km E of Levuka, Fiji](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8jq) | 2026-12-25 21:24 | 599 km |
 
 [Full report](data/2026/12/2026-12-26.md)
