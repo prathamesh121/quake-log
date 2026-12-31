@@ -11,19 +11,19 @@ node scripts/update.mjs
 ```
 
 <!-- latest -->
-## Last 24 hours (2026-12-30): 37 quakes
+## Last 24 hours (2026-12-31): 57 quakes
 
 | # | Mag | Location | Time (UTC) | Depth |
 |---|---|---|---|---|
-| 1 | 6.0 | [50 km WNW of San Antonio de los Cobres, Argentina](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9d2) | 2026-12-30 13:08 | 187 km |
-| 2 | 5.1 | [88 km S of Lata, Solomon Islands](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ay) | 2026-12-30 04:22 | 10 km |
-| 3 | 5.1 | [13 km SSE of Aomori, Japan](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ah) | 2026-12-30 02:14 | 10 km |
-| 4 | 5.0 | [West Chile Rise](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9an) | 2026-12-30 03:48 | 10 km |
-| 5 | 5.0 | [103 km W of Lata, Solomon Islands](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u983) | 2026-12-29 17:01 | 77 km |
-| 6 | 4.9 | [South Sandwich Islands region](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u99t) | 2026-12-29 23:12 | 10 km |
-| 7 | 4.6 | [28 km S of Palaióchora, Greece](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9df) | 2026-12-30 15:26 | 53 km |
-| 8 | 4.6 | [11 km N of Cortes, Philippines](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9d9) | 2026-12-30 14:11 | 78 km |
-| 9 | 4.5 | [Bonin Islands, Japan region](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u984) | 2026-12-29 16:59 | 20 km |
-| 10 | 4.4 | [248 km NW of Tobelo, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u99p) | 2026-12-29 22:40 | 73 km |
+| 1 | 6.0 | [144 km S of Boyolangu, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9hv) | 2026-12-31 02:17 | 67 km |
+| 2 | 5.4 | [62 km NNE of Hihifo, Tonga](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9f6) | 2026-12-30 20:25 | 106 km |
+| 3 | 5.1 | [248 km ESE of Biak, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9kz) | 2026-12-31 11:37 | 26 km |
+| 4 | 5.1 | [South Indian Ocean](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ey) | 2026-12-30 19:56 | 10 km |
+| 5 | 4.8 | [232 km ENE of Neiafu, Tonga](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ec) | 2026-12-30 18:23 | 10 km |
+| 6 | 4.7 | [73 km SW of Lixoúri, Greece](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9l8) | 2026-12-31 13:02 | 10 km |
+| 7 | 4.7 | [23 km ESE of Flor de Cacao, Mexico](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9k0) | 2026-12-31 06:44 | 10 km |
+| 8 | 4.6 | [15 km SSW of Methóni, Greece](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9jb) | 2026-12-31 04:49 | 10 km |
+| 9 | 4.6 | [273 km E of Levuka, Fiji](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9hn) | 2026-12-31 00:36 | 626 km |
+| 10 | 4.6 | [central Mid-Atlantic Ridge](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9fv) | 2026-12-30 21:24 | 10 km |
 
-[Full report](data/2026/12/2026-12-30.md)
+[Full report](data/2026/12/2026-12-31.md)
